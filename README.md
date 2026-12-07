@@ -361,6 +361,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [Device Test](https://rtc.wtoolskit.com/device-test)
 - [P2P Speed Test](https://rtc.wtoolskit.com/p2p-speed-test)
 - [WebRTC Diagnostics](https://rtc.wtoolskit.com/webrtc-diagnostics)
+- [Device Tool Shed Stick Drift Test](https://devicetoolshed.com/stick-drift-test/) — Measure each controller stick’s resting offset and peak drift.
 
 ---
 
