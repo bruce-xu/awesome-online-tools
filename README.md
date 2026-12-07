@@ -120,6 +120,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [Emoji Picker](https://www.wtoolskit.com/en/emoji-picker/) — Emoji picker, emoji search, emoji copy.
 - [Word Frequency](https://www.wtoolskit.com/en/word-frequency/) — Word frequency, word count, text analysis.
 - [ASCII Art](https://www.wtoolskit.com/en/ascii-art/) — Ascii art generator, image to ascii, text art.
+- [Text Tool Shed Column to Comma Separated List](https://texttoolshed.com/column-to-comma/) — Turn a pasted column into a comma-separated list or split it back into lines.
 
 ### Image Tools
 
