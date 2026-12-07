@@ -141,6 +141,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [Image to PDF](https://www.wtoolskit.com/en/image-to-pdf/) — Image to pdf, convert image to pdf, jpg to pdf.
 - [PDF to Image](https://www.wtoolskit.com/en/pdf-to-image/) — Pdf to image, pdf to png, pdf to jpg.
 - [Social Media Sizes](https://www.wtoolskit.com/en/social-media-sizes/) — Social media image sizes, facebook image size, instagram image size.
+- [Photo Tool Shed HEIC to JPG](https://phototoolshed.com/heic-to-jpg/) — Convert batches of HEIC photos to JPEG or PNG locally, with individual downloads and ZIP export.
 
 ### Media & Multimedia
 
