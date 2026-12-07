@@ -67,6 +67,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [CSV ⇄ JSON](https://www.wtoolskit.com/en/csv-json/) — Csv to json, json to csv, csv converter.
 - [Image ⇄ Base64](https://www.wtoolskit.com/en/image-base64/) — Image to base64, base64 to image, image encoder.
 - [Qrcode](https://www.wtoolskit.com/en/qrcode/) — Qr code generator, qr code decoder, wifi qr code.
+- [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) — Generates Code 128, UPC-A and EAN-13 product barcodes in the browser.
 
 ### Developer Tools
 
