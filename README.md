@@ -211,6 +211,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [Age](https://www.wtoolskit.com/en/age/) — Age calculator, birthday calculator, date of birth.
 - [Pomodoro Timer](https://www.wtoolskit.com/en/pomodoro-timer/) — Pomodoro timer, focus timer, productivity timer.
 - [Random Decision](https://www.wtoolskit.com/en/random/) — Random decision, random generator, dice roll.
+- [Health Vietnam Clinical Calculators](https://healthvietnam.com/en/tools) — Free, browser-private medical and WHO Asia-Pacific health calculators covering BMI/BMR/TDEE, eGFR, blood pressure, HbA1c, lipid panels, and pregnancy milestones.
 
 ### Security & Crypto
 
