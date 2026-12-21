@@ -210,6 +210,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [BMI](https://www.wtoolskit.com/en/bmi/) — Bmi calculator, body mass index, weight calculator.
 - [Age](https://www.wtoolskit.com/en/age/) — Age calculator, birthday calculator, date of birth.
 - [Pomodoro Timer](https://www.wtoolskit.com/en/pomodoro-timer/) — Pomodoro timer, focus timer, productivity timer.
+- [Visual Timer](https://visualtimer.org/) — Count down a custom duration with a shrinking pie or a progress bar.
 - [Random Decision](https://www.wtoolskit.com/en/random/) — Random decision, random generator, dice roll.
 
 ### Security & Crypto
