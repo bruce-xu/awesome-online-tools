@@ -142,7 +142,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [PDF to Image](https://www.wtoolskit.com/en/pdf-to-image/) — Pdf to image, pdf to png, pdf to jpg.
 - [Social Media Sizes](https://www.wtoolskit.com/en/social-media-sizes/) — Social media image sizes, facebook image size, instagram image size.
 
-### Media & Multimedia
+- [PixelArtHive](https://pixelarthive.com/) — Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.\n\n### Media & Multimedia
 
 - [Video to GIF](https://www.wtoolskit.com/en/video-to-gif/) — Video to gif, convert video to gif, mp4 to gif.
 - [Video Trimmer](https://www.wtoolskit.com/en/video-trimmer/) — Video trimmer, video cutter, cut video.
