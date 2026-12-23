@@ -201,6 +201,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 ### Everyday & Life
 
 - [Calculator](https://www.wtoolskit.com/en/calculator/) — Calculator, math calculator, scientific calculator.
+- [Percentage Calculator](https://freetoolsmenu.com/tools/percentage-calculator/) — Calculate a percentage of a value or the percentage change between two values in the browser.
 - [Mortgage](https://www.wtoolskit.com/en/mortgage/) — Mortgage calculator, loan calculator, home loan.
 - [Tax](https://www.wtoolskit.com/en/tax/) — Tax calculator, income tax, salary calculator.
 - [Amount](https://www.wtoolskit.com/en/amount/) — Number formatter, currency converter, amount formatter.
