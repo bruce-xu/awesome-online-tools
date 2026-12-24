@@ -201,6 +201,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 ### Everyday & Life
 
 - [Calculator](https://www.wtoolskit.com/en/calculator/) — Calculator, math calculator, scientific calculator.
+- [VixWall LED Wall Calculator](https://vixwall.com/calculator) — Free, no-signup client-side indoor LED video wall calculator for cabinet matrices, native resolution, single/3-phase peak amps, NovaStar port loads, and printable BOM PDF export.
 - [Mortgage](https://www.wtoolskit.com/en/mortgage/) — Mortgage calculator, loan calculator, home loan.
 - [Tax](https://www.wtoolskit.com/en/tax/) — Tax calculator, income tax, salary calculator.
 - [Amount](https://www.wtoolskit.com/en/amount/) — Number formatter, currency converter, amount formatter.
