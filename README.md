@@ -201,6 +201,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 ### Everyday & Life
 
 - [Calculator](https://www.wtoolskit.com/en/calculator/) — Calculator, math calculator, scientific calculator.
+- [True Cost Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) — Free, no-signup client-side 1-year and 3-year ownership cost-per-use calculator for D2C products (shipping, checkout upsells, subscriptions, and return risk).
 - [Mortgage](https://www.wtoolskit.com/en/mortgage/) — Mortgage calculator, loan calculator, home loan.
 - [Tax](https://www.wtoolskit.com/en/tax/) — Tax calculator, income tax, salary calculator.
 - [Amount](https://www.wtoolskit.com/en/amount/) — Number formatter, currency converter, amount formatter.
