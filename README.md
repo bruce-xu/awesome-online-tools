@@ -103,6 +103,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [Flexbox Generator](https://www.wtoolskit.com/en/flexbox-generator/) — Flexbox generator, flex layout, css flexbox.
 - [Icon Font Generator](https://www.wtoolskit.com/en/icon-font-generator/) — Icon font generator, icon css, icon font css.
 - [Social Share Link](https://www.wtoolskit.com/en/social-share/) — Social share link generator, share button, facebook share.
+- [LifeEaseTools Schema Markup Generator](https://lifeeasetools.com/schema-markup-generator/) — Generates WebPage, Article, Organization, FAQPage and BreadcrumbList JSON-LD locally without signup.
 
 ### Text & Writing
 
@@ -120,6 +121,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [Emoji Picker](https://www.wtoolskit.com/en/emoji-picker/) — Emoji picker, emoji search, emoji copy.
 - [Word Frequency](https://www.wtoolskit.com/en/word-frequency/) — Word frequency, word count, text analysis.
 - [ASCII Art](https://www.wtoolskit.com/en/ascii-art/) — Ascii art generator, image to ascii, text art.
+- [LifeEaseTools Keyword Density Checker](https://lifeeasetools.com/keyword-density-checker/) — Compares up to ten words or phrases, exact matches, word coverage and frequent terms, with CSV export in the browser.
 
 ### Image Tools
 
