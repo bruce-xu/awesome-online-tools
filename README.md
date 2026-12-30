@@ -163,6 +163,7 @@ All products share the same philosophy: **100% client-side, no account, no uploa
 - [PDF Watermark](https://www.wtoolskit.com/en/pdf-watermark/) — Pdf watermark, add watermark to pdf, pdf stamp.
 - [Image to PDF](https://www.wtoolskit.com/en/image-to-pdf/) — Image to pdf, convert image to pdf, jpg to pdf.
 - [PDF to Image](https://www.wtoolskit.com/en/pdf-to-image/) — Pdf to image, pdf to png, pdf to jpg.
+- [DocRescue](https://kardoonin.github.io/DocRescue/) — Extract readable text from damaged Word, PowerPoint and OpenDocument files in the browser.
 - [ZIP Manager](https://www.wtoolskit.com/en/zip-manager/) — Zip file, unzip, extract zip.
 - [File Encryptor](https://www.wtoolskit.com/en/file-encryptor/) — File encryption, file decrypt, aes encryption.
 
